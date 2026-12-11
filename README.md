@@ -150,13 +150,7 @@ FraudGuard-AI/
 - The application trains models from scratch on every analysis run; there is no pre-trained model bundled with it.
 - Predictions are investigation leads, not proof of fraud. Any flagged transaction needs human review before action.
 
-## Team
 
-| Member | Role |
-| --- | --- |
-| Menna Allah El Sayed Badawy Ali | Backend |
-| Nermin Khaled Abdel Mottaleb Mohamed | UI Design |
-| Hagar Osama Mohamed Lotfy | Frontend |
-| Weaam Abdel Nasser Karam Abu Khamis | Frontend |
+## UI
+<img width="1881" height="980" alt="image" src="https://github.com/user-attachments/assets/65b64f3d-152f-4926-8093-f05b29585bb4" />
 
-All team members collaborate on the AI and modelling work.
